@@ -1,1 +1,16 @@
 hello ravisaran 
+
+open gitbash 
+
+git config --global user.email "your@email.com"
+git config --global user.name "ravisaranj"
+
+pwd
+cd d:
+ll
+cd Selenium-practice
+ll
+cd JRS
+ll
+git status
+git add . ; git commit -m "new" ; git push origin main
